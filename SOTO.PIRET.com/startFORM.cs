@@ -30,8 +30,15 @@ namespace SOTO.PIRET.com
             time = _time;
             prise = _prise;
             picture = new PictureBox();
-            picture.Load("../../pictures" + name + ".png");
-            label = new Label();
+            try
+            {
+                picture.Load("../../pictures" + name + ".png");
+            }
+            catch (Exception) { } 
+            
+            
+             
+             label = new Label();
             label.Text = name;
 
 
@@ -44,7 +51,7 @@ namespace SOTO.PIRET.com
 
     public partial class startFORMnotreg : Form
     {
-        List<FILM> films = new<FILM>();
+        FILM[] fILMs = new FILM[5]; 
 
 
 
@@ -53,15 +60,32 @@ namespace SOTO.PIRET.com
         {
             InitializeComponent();
 
-            films[0] = new FILM("операция ы и другие приключения шурика","советские",1965, 5 .1.36 );
+            films[0] = new FILM("операция ы и другие приключения шурика","советские",1965, 5 ,1.36 );
             films[1] = new FILM("игра в кальмара", "сериалы ", 2021, 4, 1.03);
-            films[2] = new FILM("крик", "хорор", 1996, 4 .1.51);
+            films[2] = new FILM("крик", "хорор", 1996, 4 ,1.51);
             films[3] = new FILM("атака мертвецов ОСОВЕЦ", "исторический боевик", 2014, 3 ,23);
         } 
 
         private void startFORM_Load(object sender, EventArgs e)
         {
+            int x = 37;
+            
+            for (int i = 0; i < 5; i++)
+            {
 
+                fILMs[i].picture.Location = new Point(x, 149);
+                fILMs[i].picture.Size = new Size(185, 274);
+                fILMs[i].picture.SizeMode = PictureBoxSizeMode.Zoom ;
+                fILMs[i].picture.Click += new EventHandler(this.picFilm_Click);
+                MainPanel.Control.Add(fILMs[i].picture);
+
+                fILMs[i].label.Location = new Point(x, 437);
+                fILMs[i].label.Size = new Size(289, 16);
+                MainPanel.Control.Add(fILMs[i].label);
+                x += 290
+            }
+                    
+                    
         }
 
         private void label1_Click(object sender, EventArgs e)
@@ -78,7 +102,7 @@ namespace SOTO.PIRET.com
         {
 
             PictureBox pb = (PictureBox)sender;
-            FILM frm = new FILM( Tag ToString);
+            FILM frm = new FILM( Tag.ToString());
             frm.Show();
         }
 
@@ -105,7 +129,7 @@ namespace SOTO.PIRET.com
         private void REGISTR_Click(object sender, EventArgs e)
         {
             RegistrForm registrForm = new RegistrForm();
-            frm.ShowDiolog();
+            
         }
     }
 }
