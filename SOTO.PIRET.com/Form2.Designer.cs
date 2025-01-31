@@ -1,6 +1,6 @@
 ﻿namespace SOTO.PIRET.com
 {
-    partial class FILM
+    partial class Film
     {
         /// <summary>
         /// Required designer variable.
@@ -28,41 +28,52 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.FILMlabel = new System.Windows.Forms.Label();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            this.Filmlabel = new System.Windows.Forms.Label();
+            this.FilmPictureBox = new System.Windows.Forms.PictureBox();
+            this.cotegory = new System.Windows.Forms.Label();
+            ((System.ComponentModel.ISupportInitialize)(this.FilmPictureBox)).BeginInit();
             this.SuspendLayout();
             // 
-            // FILMlabel
+            // Filmlabel
             // 
-            this.FILMlabel.AutoSize = true;
-            this.FILMlabel.Location = new System.Drawing.Point(29, 367);
-            this.FILMlabel.Name = "FILMlabel";
-            this.FILMlabel.Size = new System.Drawing.Size(44, 16);
-            this.FILMlabel.TabIndex = 0;
-            this.FILMlabel.Text = "label1";
-            this.FILMlabel.Click += new System.EventHandler(this.FILMlabel_Click);
+            this.Filmlabel.AutoSize = true;
+            this.Filmlabel.Location = new System.Drawing.Point(29, 367);
+            this.Filmlabel.Name = "Filmlabel";
+            this.Filmlabel.Size = new System.Drawing.Size(44, 16);
+            this.Filmlabel.TabIndex = 0;
+            this.Filmlabel.Text = "label1";
+            this.Filmlabel.Click += new System.EventHandler(this.FILMlabel_Click);
             // 
-            // pictureBox1
+            // FilmPictureBox
             // 
-            this.pictureBox1.Location = new System.Drawing.Point(21, 28);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(263, 298);
-            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox1.TabIndex = 1;
-            this.pictureBox1.TabStop = false;
+            this.FilmPictureBox.Location = new System.Drawing.Point(21, 28);
+            this.FilmPictureBox.Name = "FilmPictureBox";
+            this.FilmPictureBox.Size = new System.Drawing.Size(263, 298);
+            this.FilmPictureBox.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.FilmPictureBox.TabIndex = 1;
+            this.FilmPictureBox.TabStop = false;
             // 
-            // FILM
+            // cotegory
+            // 
+            this.cotegory.AutoSize = true;
+            this.cotegory.Location = new System.Drawing.Point(29, 411);
+            this.cotegory.Name = "cotegory";
+            this.cotegory.Size = new System.Drawing.Size(44, 16);
+            this.cotegory.TabIndex = 2;
+            this.cotegory.Text = "label1";
+            // 
+            // Film
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Cyan;
             this.ClientSize = new System.Drawing.Size(1092, 648);
-            this.Controls.Add(this.pictureBox1);
-            this.Controls.Add(this.FILMlabel);
-            this.Name = "FILM";
+            this.Controls.Add(this.cotegory);
+            this.Controls.Add(this.FilmPictureBox);
+            this.Controls.Add(this.Filmlabel);
+            this.Name = "Film";
             this.Text = "FILM";
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.FilmPictureBox)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -70,7 +81,8 @@
 
         #endregion
 
-        private System.Windows.Forms.Label FILMlabel;
-        private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.Label Filmlabel;
+        private System.Windows.Forms.PictureBox FilmPictureBox;
+        private System.Windows.Forms.Label cotegory;
     }
 }

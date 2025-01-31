@@ -35,5 +35,10 @@ namespace SOTO.PIRET.com
           AdminForm adminForm = new AdminForm();
           adminForm.ShowDialog();
         }
+
+        private void pictureBox3_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

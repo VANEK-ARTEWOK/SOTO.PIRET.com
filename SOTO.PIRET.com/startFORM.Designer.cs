@@ -38,12 +38,16 @@
             this.button1 = new System.Windows.Forms.Button();
             this.panel1 = new System.Windows.Forms.Panel();
             this.button2 = new System.Windows.Forms.Button();
+            this.MainPanel = new System.Windows.Forms.Panel();
+            this.panel2 = new System.Windows.Forms.Panel();
             this.panel1.SuspendLayout();
+            this.MainPanel.SuspendLayout();
+            this.panel2.SuspendLayout();
             this.SuspendLayout();
             // 
             // Vxod
             // 
-            this.Vxod.Location = new System.Drawing.Point(12, 12);
+            this.Vxod.Location = new System.Drawing.Point(6, 14);
             this.Vxod.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.Vxod.Name = "Vxod";
             this.Vxod.Size = new System.Drawing.Size(133, 33);
@@ -54,7 +58,7 @@
             // 
             // REGISTR
             // 
-            this.REGISTR.Location = new System.Drawing.Point(517, 12);
+            this.REGISTR.Location = new System.Drawing.Point(158, 15);
             this.REGISTR.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.REGISTR.Name = "REGISTR";
             this.REGISTR.Size = new System.Drawing.Size(269, 32);
@@ -66,7 +70,7 @@
             // NAME
             // 
             this.NAME.AutoSize = true;
-            this.NAME.Location = new System.Drawing.Point(168, 21);
+            this.NAME.Location = new System.Drawing.Point(332, 111);
             this.NAME.Name = "NAME";
             this.NAME.Size = new System.Drawing.Size(44, 16);
             this.NAME.TabIndex = 2;
@@ -120,16 +124,18 @@
             // 
             // panel1
             // 
+            this.panel1.BackColor = System.Drawing.Color.Blue;
             this.panel1.Controls.Add(this.button2);
             this.panel1.Controls.Add(this.NAMEfilm);
             this.panel1.Controls.Add(this.textBox1);
             this.panel1.Controls.Add(this.button1);
             this.panel1.Controls.Add(this.Kotigor);
             this.panel1.Controls.Add(this.comboBox1);
-            this.panel1.Location = new System.Drawing.Point(2, 50);
+            this.panel1.Location = new System.Drawing.Point(2, 67);
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(1275, 84);
             this.panel1.TabIndex = 17;
+            this.panel1.Paint += new System.Windows.Forms.PaintEventHandler(this.panel1_Paint);
             // 
             // button2
             // 
@@ -141,16 +147,36 @@
             this.button2.UseVisualStyleBackColor = true;
             this.button2.Click += new System.EventHandler(this.button2_Click);
             // 
+            // MainPanel
+            // 
+            this.MainPanel.BackColor = System.Drawing.Color.Red;
+            this.MainPanel.Controls.Add(this.NAME);
+            this.MainPanel.ForeColor = System.Drawing.Color.Red;
+            this.MainPanel.Location = new System.Drawing.Point(2, 157);
+            this.MainPanel.Name = "MainPanel";
+            this.MainPanel.Size = new System.Drawing.Size(1275, 456);
+            this.MainPanel.TabIndex = 18;
+            this.MainPanel.TabStop = true;
+            // 
+            // panel2
+            // 
+            this.panel2.BackColor = System.Drawing.Color.White;
+            this.panel2.Controls.Add(this.Vxod);
+            this.panel2.Controls.Add(this.REGISTR);
+            this.panel2.Location = new System.Drawing.Point(2, -3);
+            this.panel2.Name = "panel2";
+            this.panel2.Size = new System.Drawing.Size(1282, 60);
+            this.panel2.TabIndex = 19;
+            // 
             // startFORMnotreg
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(63)))), ((int)(((byte)(191)))), ((int)(((byte)(194)))));
             this.ClientSize = new System.Drawing.Size(1279, 626);
+            this.Controls.Add(this.panel2);
+            this.Controls.Add(this.MainPanel);
             this.Controls.Add(this.panel1);
-            this.Controls.Add(this.NAME);
-            this.Controls.Add(this.REGISTR);
-            this.Controls.Add(this.Vxod);
             this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.Name = "startFORMnotreg";
             this.Text = "startFORM";
@@ -158,8 +184,10 @@
             this.Click += new System.EventHandler(this.picFilm_Click);
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
+            this.MainPanel.ResumeLayout(false);
+            this.MainPanel.PerformLayout();
+            this.panel2.ResumeLayout(false);
             this.ResumeLayout(false);
-            this.PerformLayout();
 
         }
 
@@ -175,5 +203,7 @@
         private System.Windows.Forms.Button button1;
         private System.Windows.Forms.Panel panel1;
         private System.Windows.Forms.Button button2;
+        private System.Windows.Forms.Panel MainPanel;
+        private System.Windows.Forms.Panel panel2;
     }
 }

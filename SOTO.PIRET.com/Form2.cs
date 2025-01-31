@@ -11,14 +11,16 @@ using System.Xml.Linq;
 
 namespace SOTO.PIRET.com
 {
-    public partial class FILM : Form
+    public partial class Film : Form
     {
-        public FILM(string name)
+        public Film(string name)
         {
             InitializeComponent();
             Text = name;
-            FILMlabel.Text = name;
-            FILMPictureBux.Load("../../pictures" + name);
+            Filmlabel.Text = name;
+            FilmPictureBox.Load("../../pictures" + name);
+            cotegory.Text = "Категория фильма" + Film.category;
+
 
         }
 

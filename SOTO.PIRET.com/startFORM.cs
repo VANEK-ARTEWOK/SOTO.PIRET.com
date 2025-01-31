@@ -34,7 +34,14 @@ namespace SOTO.PIRET.com
             {
                 picture.Load("../../pictures" + name + ".png");
             }
-            catch (Exception) { } 
+            catch (Exception) 
+            {
+                
+
+                 
+
+
+            } 
             
             
              
@@ -51,25 +58,31 @@ namespace SOTO.PIRET.com
 
     public partial class startFORMnotreg : Form
     {
-        FILM[] fILMs = new FILM[5]; 
+        FILM[] fILMs = new FILM[8]; 
 
 
 
 
-        public startFORMnotreg(string text_buttun)
+           
+        public startFORMnotreg()
         {
             InitializeComponent();
-
-            films[0] = new FILM("операция ы и другие приключения шурика","советские",1965, 5 ,1.36 );
-            films[1] = new FILM("игра в кальмара", "сериалы ", 2021, 4, 1.03);
-            films[2] = new FILM("крик", "хорор", 1996, 4 ,1.51);
-            films[3] = new FILM("атака мертвецов ОСОВЕЦ", "исторический боевик", 2014, 3 ,23);
+            
+            fILMs[0] = new FILM("ОПЕРАЦЫЯ Ы И ДРУГИЕ ПРИКЛЮЧЕНИЯ ШУРИКА","советские",1965, 5 ,1.36 );
+            fILMs[1] = new FILM("игра в кальмара", "сериалы ", 2021, 4, 1.03);
+            fILMs[2] = new FILM("КРИК", "хорор", 1996, 4 ,1.51);
+            fILMs[3] = new FILM("АТАКА_МЕРТВЕЦОВОСОВЕЦ", "исторический боевик", 2014, 3 ,0.23);
+            fILMs[4] = new FILM("НОВОБРАНЕЦ", "сериалы", 2018, 4, 0.43);
+            fILMs[5] = new FILM("КУХНЯ", "камедия ", 2012, 5, 0.25);
+            fILMs[6] = new FILM("ФНАФ", "хорор", 2024, 4, 1.50);
+            fILMs[7] = new FILM("ТЕРМИНАТОР", "боевик", 1984, 5, 1.47);
+        
         } 
 
         private void startFORM_Load(object sender, EventArgs e)
         {
             int x = 37;
-            
+            int y = 25;
             for (int i = 0; i < 5; i++)
             {
 
@@ -77,12 +90,15 @@ namespace SOTO.PIRET.com
                 fILMs[i].picture.Size = new Size(185, 274);
                 fILMs[i].picture.SizeMode = PictureBoxSizeMode.Zoom ;
                 fILMs[i].picture.Click += new EventHandler(this.picFilm_Click);
-                MainPanel.Control.Add(fILMs[i].picture);
+                MainPanel.Controls.Add(fILMs[i].picture);
 
                 fILMs[i].label.Location = new Point(x, 437);
-                fILMs[i].label.Size = new Size(289, 16);
-                MainPanel.Control.Add(fILMs[i].label);
-                x += 290
+                fILMs[i].label.Size = new Size(289, y);
+                MainPanel.Controls.Add(fILMs[i].label);
+                x += 290;
+                if(x+250 > MainPanel.Width) { x = 30; y = 240 }
+            
+            
             }
                     
                     
@@ -102,8 +118,15 @@ namespace SOTO.PIRET.com
         {
 
             PictureBox pb = (PictureBox)sender;
-            FILM frm = new FILM( Tag.ToString());
-            frm.Show();
+            for (int i=0; i<8; i++) 
+            { if (pb.Tag == fILMs[i].name) 
+                {
+                    FILM frm = new FILM(Tag.ToString());
+                    frm.Show();
+                } 
+            }
+
+            
         }
 
         private void label1_Click_1(object sender, EventArgs e)
@@ -130,6 +153,11 @@ namespace SOTO.PIRET.com
         {
             RegistrForm registrForm = new RegistrForm();
             
+        }
+
+        private void panel1_Paint(object sender, PaintEventArgs e)
+        {
+
         }
     }
 }
