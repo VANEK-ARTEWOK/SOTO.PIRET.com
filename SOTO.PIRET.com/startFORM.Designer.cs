@@ -33,7 +33,7 @@
             this.NAME = new System.Windows.Forms.Label();
             this.textBox1 = new System.Windows.Forms.TextBox();
             this.NAMEfilm = new System.Windows.Forms.Label();
-            this.comboBox1 = new System.Windows.Forms.ComboBox();
+            this.CategoryComboBox = new System.Windows.Forms.ComboBox();
             this.Kotigor = new System.Windows.Forms.Label();
             this.button1 = new System.Windows.Forms.Button();
             this.panel1 = new System.Windows.Forms.Panel();
@@ -41,7 +41,6 @@
             this.MainPanel = new System.Windows.Forms.Panel();
             this.panel2 = new System.Windows.Forms.Panel();
             this.panel1.SuspendLayout();
-            this.MainPanel.SuspendLayout();
             this.panel2.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -70,7 +69,7 @@
             // NAME
             // 
             this.NAME.AutoSize = true;
-            this.NAME.Location = new System.Drawing.Point(332, 111);
+            this.NAME.Location = new System.Drawing.Point(1201, 22);
             this.NAME.Name = "NAME";
             this.NAME.Size = new System.Drawing.Size(44, 16);
             this.NAME.TabIndex = 2;
@@ -94,14 +93,15 @@
             this.NAMEfilm.TabIndex = 4;
             this.NAMEfilm.Text = "НАЗВАНИЕ";
             // 
-            // comboBox1
+            // CategoryComboBox
             // 
-            this.comboBox1.FormattingEnabled = true;
-            this.comboBox1.Location = new System.Drawing.Point(102, 40);
-            this.comboBox1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.comboBox1.Name = "comboBox1";
-            this.comboBox1.Size = new System.Drawing.Size(143, 24);
-            this.comboBox1.TabIndex = 5;
+            this.CategoryComboBox.FormattingEnabled = true;
+            this.CategoryComboBox.Location = new System.Drawing.Point(102, 40);
+            this.CategoryComboBox.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.CategoryComboBox.Name = "CategoryComboBox";
+            this.CategoryComboBox.Size = new System.Drawing.Size(545, 24);
+            this.CategoryComboBox.TabIndex = 5;
+            this.CategoryComboBox.SelectedIndexChanged += new System.EventHandler(this.CategoryComboBox_SelectedIndexChanged);
             // 
             // Kotigor
             // 
@@ -121,16 +121,17 @@
             this.button1.TabIndex = 7;
             this.button1.Text = "НАЙТИ";
             this.button1.UseVisualStyleBackColor = true;
+            this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
             // panel1
             // 
-            this.panel1.BackColor = System.Drawing.Color.Blue;
+            this.panel1.BackColor = System.Drawing.Color.Red;
             this.panel1.Controls.Add(this.button2);
             this.panel1.Controls.Add(this.NAMEfilm);
             this.panel1.Controls.Add(this.textBox1);
             this.panel1.Controls.Add(this.button1);
             this.panel1.Controls.Add(this.Kotigor);
-            this.panel1.Controls.Add(this.comboBox1);
+            this.panel1.Controls.Add(this.CategoryComboBox);
             this.panel1.Location = new System.Drawing.Point(2, 67);
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(1275, 84);
@@ -149,18 +150,18 @@
             // 
             // MainPanel
             // 
-            this.MainPanel.BackColor = System.Drawing.Color.Red;
-            this.MainPanel.Controls.Add(this.NAME);
+            this.MainPanel.BackColor = System.Drawing.Color.Yellow;
             this.MainPanel.ForeColor = System.Drawing.Color.Red;
             this.MainPanel.Location = new System.Drawing.Point(2, 157);
             this.MainPanel.Name = "MainPanel";
-            this.MainPanel.Size = new System.Drawing.Size(1275, 456);
+            this.MainPanel.Size = new System.Drawing.Size(1275, 468);
             this.MainPanel.TabIndex = 18;
             this.MainPanel.TabStop = true;
             // 
             // panel2
             // 
-            this.panel2.BackColor = System.Drawing.Color.White;
+            this.panel2.BackColor = System.Drawing.Color.Black;
+            this.panel2.Controls.Add(this.NAME);
             this.panel2.Controls.Add(this.Vxod);
             this.panel2.Controls.Add(this.REGISTR);
             this.panel2.Location = new System.Drawing.Point(2, -3);
@@ -184,9 +185,8 @@
             this.Click += new System.EventHandler(this.picFilm_Click);
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
-            this.MainPanel.ResumeLayout(false);
-            this.MainPanel.PerformLayout();
             this.panel2.ResumeLayout(false);
+            this.panel2.PerformLayout();
             this.ResumeLayout(false);
 
         }
@@ -198,7 +198,7 @@
         private System.Windows.Forms.Label NAME;
         private System.Windows.Forms.TextBox textBox1;
         private System.Windows.Forms.Label NAMEfilm;
-        private System.Windows.Forms.ComboBox comboBox1;
+        private System.Windows.Forms.ComboBox CategoryComboBox;
         private System.Windows.Forms.Label Kotigor;
         private System.Windows.Forms.Button button1;
         private System.Windows.Forms.Panel panel1;

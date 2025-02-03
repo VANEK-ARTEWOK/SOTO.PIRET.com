@@ -21,14 +21,14 @@ namespace SOTO.PIRET.com
         public PictureBox picture;
         public Label label;
 
-        public FILM(string _name, string _category, int _data, int _evaluation, int _time, int _prise)
+        public FILM(string _name, string _category, int _data, int _evaluation, int _time, int _prise, string _recall )
         {
             name = _name;
             category = _category;
             data = _data;
             evaluation = _evaluation;
             time = _time;
-            prise = _prise;
+            recall = _recall;
             picture = new PictureBox();
             try
             {
@@ -58,32 +58,34 @@ namespace SOTO.PIRET.com
 
     public partial class startFORMnotreg : Form
     {
-        FILM[] fILMs = new FILM[8]; 
+        FILM[] fILMs = new FILM[11]; 
 
 
 
 
            
-        public startFORMnotreg()
+        public startFORM()
         {
             InitializeComponent();
             
-            fILMs[0] = new FILM("ОПЕРАЦЫЯ Ы И ДРУГИЕ ПРИКЛЮЧЕНИЯ ШУРИКА","советские",1965, 5 ,1.36 );
-            fILMs[1] = new FILM("игра в кальмара", "сериалы ", 2021, 4, 1.03);
-            fILMs[2] = new FILM("КРИК", "хорор", 1996, 4 ,1.51);
-            fILMs[3] = new FILM("АТАКА_МЕРТВЕЦОВОСОВЕЦ", "исторический боевик", 2014, 3 ,0.23);
-            fILMs[4] = new FILM("НОВОБРАНЕЦ", "сериалы", 2018, 4, 0.43);
-            fILMs[5] = new FILM("КУХНЯ", "камедия ", 2012, 5, 0.25);
-            fILMs[6] = new FILM("ФНАФ", "хорор", 2024, 4, 1.50);
-            fILMs[7] = new FILM("ТЕРМИНАТОР", "боевик", 1984, 5, 1.47);
-        
+            fILMs[0] = new fILMs ("ОПЕРАЦЫЯ Ы И ДРУГИЕ ПРИКЛЮЧЕНИЯ ШУРИКА","советские",1965, 5 ,1.36,"ВЕЛИКОЛЕТНАЯ КАМЕДИЯ ОЖИЗНИ СОВЕТСКОГОСТУДЕНТАИ НЕ ТОЛЬКО" );
+            fILMs[1] = new fILMs ("игра в кальмара", "сериалы ", 2021, 4, 1.03, "СЕРИАЛ О ИГРЕ СО СМЕРТЬЮ ПОЛУЧИТ ЛИ КИ ХУН ГЛАВНЫЙ ПРИЗ ИЛИ ПОГИБНЕТ В ОДНОЙ ИЗ ИГР");
+            fILMs[2] = new fILMs ("КРИК", "хорор", 1996, 4 ,1.51, "КАМЕДИЙНЫЙ ХОРОР О ЗАБАВНОМ УБИЙЦЕ");
+            fILMs[3] = new fILMs ("АТАКА_МЕРТВЕЦОВОСОВЕЦ", "боевик", 2014, 3 ,0.23, "БОЕВИК ОСНОВАНЫЙ НА РЕАЛЬНЫХ СОБЫТИЯХ 1915 ГОДА");
+            fILMs[4] = new fILMs ("НОВОБРАНЕЦ", "сериалы", 2018, 4, 0.43, "СЕРИАЛ О НОВЕНЬКОМ .НО НЕ МОЛОДОМ КОПЕ ");
+            fILMs[5] = new fILMs ("КУХНЯ", "камедия ", 2012, 5, 0.25, "ВКУСНАЯ КАМЕДИЯ О РЕСТАРАНЕ (КЛОТ МАНЕ) И ЕГО РАБОТНИКАХ.......ДОСТУПО С ПОДПИСКИ Н_ТАЙМ");
+            fILMs[6] = new fILMs ("ФНАФ", "хорор", 2024, 4, 1.50, "РАБОТА НАЧНЫМ ОХРАНИКОМ В ЗАБРОШЕНОЙ ПИЦЦЕРИИ ФАЗБЕРА РАЗВЕ НЕ ЛЕГКО .......ДОСТУПО С ПОДПИСКИ Н_ТАЙМ");
+            fILMs[7] = new fILMs ("ТЕРМИНАТОР", "боевик", 1984, 5, 1.47, "БОЕВИК О ВАСТАНИИ МАШИН И ПУТИШЕСТВИЯХ ВО ВРЕМЕНИ ");
+            fILMs[8] = new fILMs ("КЛИНОК РАССЕКАЮЩИЙ ДЕМОНОВ", "аниме", 2024, 4, 1.50, "ЗАХВАТЫВАЮЩАЯ САГА О ИСТРЕБИТЕЛЕ ДЕМОНОВ И ЕГО ДРУЗЬЯХ");
+            fILMs[9] = new fILMs ("ТАКСИ", "боевик", 1998, 5, 1.30, "ИСТОРИЯ О НЕОБЫЧНОМ ТАКСИСТЕ КОТОРЫЙ СВЯЗАЛСЯ С ПРОБЛЕМАМИ");
+            fILMs[10] = new fILMs("СМЕШАРИКИ НАЧАЛО", "камедия", 1998, 5, 1.30, "ДЕТСКИЕ ПЕРСОНАЖИ ПОТЕРЯЛИСЬ В БОЛЬШОМ ГОРОДЕ ,ПРЕДЫСТОРИЯ ПИНА И КАПАТЫЧА ВСЕ ЖДЕТ ВАС ЗДЕСЬ.......ДОСТУПО С ПОДПИСКИ Н_ТАЙМ");
         } 
 
         private void startFORM_Load(object sender, EventArgs e)
         {
             int x = 37;
             int y = 25;
-            for (int i = 0; i < 5; i++)
+            for (int i = 0; i < 11; i++)
             {
 
                 fILMs[i].picture.Location = new Point(x, 149);
@@ -118,7 +120,7 @@ namespace SOTO.PIRET.com
         {
 
             PictureBox pb = (PictureBox)sender;
-            for (int i=0; i<8; i++) 
+            for (int i=0; i<11; i++) 
             { if (pb.Tag == fILMs[i].name) 
                 {
                     FILM frm = new FILM(Tag.ToString());
@@ -158,6 +160,16 @@ namespace SOTO.PIRET.com
         private void panel1_Paint(object sender, PaintEventArgs e)
         {
 
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void CategoryComboBox_SelectedIndexChanged(object sender, EventArgs e)
+        {
+   
         }
     }
 }
