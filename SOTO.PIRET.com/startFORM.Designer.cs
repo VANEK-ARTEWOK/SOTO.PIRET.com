@@ -31,7 +31,7 @@
             this.Vxod = new System.Windows.Forms.Button();
             this.REGISTR = new System.Windows.Forms.Button();
             this.NAME = new System.Windows.Forms.Label();
-            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.NametextBox = new System.Windows.Forms.TextBox();
             this.NAMEfilm = new System.Windows.Forms.Label();
             this.CategoryComboBox = new System.Windows.Forms.ComboBox();
             this.Kotigor = new System.Windows.Forms.Label();
@@ -46,23 +46,23 @@
             // 
             // Vxod
             // 
-            this.Vxod.Location = new System.Drawing.Point(6, 14);
+            this.Vxod.Location = new System.Drawing.Point(929, 13);
             this.Vxod.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.Vxod.Name = "Vxod";
-            this.Vxod.Size = new System.Drawing.Size(133, 33);
+            this.Vxod.Size = new System.Drawing.Size(248, 33);
             this.Vxod.TabIndex = 0;
-            this.Vxod.Text = "ВОЙТИ";
+            this.Vxod.Text = "Я УЖЕ ЭНТАЙМЕР ";
             this.Vxod.UseVisualStyleBackColor = true;
             this.Vxod.Click += new System.EventHandler(this.Vxod_Click);
             // 
             // REGISTR
             // 
-            this.REGISTR.Location = new System.Drawing.Point(158, 15);
+            this.REGISTR.Location = new System.Drawing.Point(10, 14);
             this.REGISTR.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.REGISTR.Name = "REGISTR";
             this.REGISTR.Size = new System.Drawing.Size(269, 32);
             this.REGISTR.TabIndex = 1;
-            this.REGISTR.Text = "РЕГИСТРАЦИЯ";
+            this.REGISTR.Text = "Я НОВЕНЬКИЙ ";
             this.REGISTR.UseVisualStyleBackColor = true;
             this.REGISTR.Click += new System.EventHandler(this.REGISTR_Click);
             // 
@@ -75,14 +75,14 @@
             this.NAME.TabIndex = 2;
             this.NAME.Text = "label1";
             // 
-            // textBox1
+            // NametextBox
             // 
-            this.textBox1.Location = new System.Drawing.Point(102, 2);
-            this.textBox1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.textBox1.Multiline = true;
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(613, 32);
-            this.textBox1.TabIndex = 3;
+            this.NametextBox.Location = new System.Drawing.Point(102, 2);
+            this.NametextBox.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.NametextBox.Multiline = true;
+            this.NametextBox.Name = "NametextBox";
+            this.NametextBox.Size = new System.Drawing.Size(613, 32);
+            this.NametextBox.TabIndex = 3;
             // 
             // NAMEfilm
             // 
@@ -128,7 +128,7 @@
             this.panel1.BackColor = System.Drawing.Color.Red;
             this.panel1.Controls.Add(this.button2);
             this.panel1.Controls.Add(this.NAMEfilm);
-            this.panel1.Controls.Add(this.textBox1);
+            this.panel1.Controls.Add(this.NametextBox);
             this.panel1.Controls.Add(this.button1);
             this.panel1.Controls.Add(this.Kotigor);
             this.panel1.Controls.Add(this.CategoryComboBox);
@@ -196,7 +196,7 @@
         private System.Windows.Forms.Button Vxod;
         private System.Windows.Forms.Button REGISTR;
         private System.Windows.Forms.Label NAME;
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.TextBox NametextBox;
         private System.Windows.Forms.Label NAMEfilm;
         private System.Windows.Forms.ComboBox CategoryComboBox;
         private System.Windows.Forms.Label Kotigor;
