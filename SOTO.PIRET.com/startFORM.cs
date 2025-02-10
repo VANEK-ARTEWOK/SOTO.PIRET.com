@@ -50,16 +50,12 @@ namespace SOTO.PIRET.com
 
 
         }
-   
-    
-    
-    
     }           
 
     public partial class startFORMnotreg : Form
     {
-        FILM[] fILMs = new fILMs[chater]; 
 
+        public static List<FILM> films = new List<FILM>();
 
 
 
