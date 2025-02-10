@@ -122,10 +122,11 @@
             this.button1.Text = "НАЙТИ";
             this.button1.UseVisualStyleBackColor = true;
             this.button1.Click += new System.EventHandler(this.button1_Click);
+            this.button1.Resize += new System.EventHandler(this.button1_Resize);
             // 
             // panel1
             // 
-            this.panel1.BackColor = System.Drawing.Color.Red;
+            this.panel1.BackColor = System.Drawing.Color.Lime;
             this.panel1.Controls.Add(this.button2);
             this.panel1.Controls.Add(this.NAMEfilm);
             this.panel1.Controls.Add(this.NametextBox);
@@ -150,17 +151,19 @@
             // 
             // MainPanel
             // 
-            this.MainPanel.BackColor = System.Drawing.Color.Yellow;
+            this.MainPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(192)))));
             this.MainPanel.ForeColor = System.Drawing.Color.Red;
             this.MainPanel.Location = new System.Drawing.Point(2, 157);
             this.MainPanel.Name = "MainPanel";
             this.MainPanel.Size = new System.Drawing.Size(1275, 468);
             this.MainPanel.TabIndex = 18;
             this.MainPanel.TabStop = true;
+            this.MainPanel.Paint += new System.Windows.Forms.PaintEventHandler(this.MainPanel_Paint);
+            this.MainPanel.Resize += new System.EventHandler(this.MainPanel_Resize);
             // 
             // panel2
             // 
-            this.panel2.BackColor = System.Drawing.Color.Black;
+            this.panel2.BackColor = System.Drawing.Color.White;
             this.panel2.Controls.Add(this.NAME);
             this.panel2.Controls.Add(this.Vxod);
             this.panel2.Controls.Add(this.REGISTR);

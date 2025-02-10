@@ -19,7 +19,7 @@ namespace SOTO.PIRET.com
             Text = name;
             Filmlabel.Text = name;
             FilmPictureBox.Load("../../pictures" + name);
-            cotegory.Text = "Категория фильма" + FILM.category;
+            cotegory.Text = "Категория фильма" + films.category;
 
 
         }
